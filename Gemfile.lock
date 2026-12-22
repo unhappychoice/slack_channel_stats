@@ -100,7 +100,7 @@ GEM
     fiber-storage (1.0.1)
     formatador (1.2.3)
       reline
-    github_changelog_generator (1.22.1)
+    github_changelog_generator (1.23.0)
       activesupport
       async (>= 1.25.0)
       async-http-faraday
@@ -135,7 +135,7 @@ GEM
     io-endpoint (0.19.0)
       openssl (>= 3.3.0)
     io-event (1.22.3)
-    io-stream (0.14.0)
+    io-stream (0.15.0)
       openssl (>= 3.3)
     json (2.21.2)
     kramdown (1.16.2)
@@ -175,7 +175,7 @@ GEM
     prism (2.3.0-x86_64-darwin)
     protocol-hpack (1.5.1)
     protocol-http (0.72.1)
-    protocol-http1 (0.41.1)
+    protocol-http1 (0.43.0)
       protocol-http (~> 0.68)
     protocol-http2 (0.29.2)
       protocol-hpack (~> 1.4)
